@@ -1,0 +1,162 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+}
+
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* nav area design  */
+
+.nav-area{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+ /* left area  */
+.logo-area{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    width: 40px;
+}
+.logo-text-area h2{
+font-size: 22px;
+line-height: 1;
+}
+
+.logo-text-area span{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* midil area  */
+
+.menu-bar{
+    display: flex;
+    gap: 32px;
+}
+
+.menu-bar a{
+    text-decoration: none;
+    color: #222;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* right area  */
+.nav-btn button {
+background: #054ca8;
+color: white;
+border: none;
+padding: 15px 30px;
+border-radius: 10px;
+font-size: 15px;
+cursor: pointer;
+}
+
+/* banner area  */
+.hero-banner{
+    background-image:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)), url("./imges/banner.jpg");
+    background-size: cover;
+     background-position:center;
+     background-repeat:no-repeat;
+     height: 100vh;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.bannar-content{
+    text-align: center;
+    color: white;
+    max-width: 900px;
+    padding: 20px;
+}
+
+.bannar-content h1 {
+font-size: 65px;
+font-weight: 700;
+margin-bottom: 20px;
+}
+
+
+.bannar-content p{
+font-size: 20px;
+line-height: 1.6;
+color: white;
+margin-bottom:800px;
+}
+.btn{
+    display: inline-block;
+    background:#054ca8;
+    text-decoration: none;
+    color: white;
+    border-radius: 10px;
+    padding: 15px 30px;
+    font-size: 22px;
+     font-weight:600;
+}
+
+/* the speakers area  */
+.speakers{
+   width: 90%;
+   max-width: 1250px;
+   margin: 70px auto;
+}
+.speakers-content h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 50px;
+}
+
+.The-speakers{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 32px;
+}
+
+.speakers-card{
+    background: white;
+    border-radius: 11px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,.8);
+}
+.speakers-card span{
+color: #2563eb;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+
+.speakers-card img{
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    display: block;
+}
+.speaker-info{
+    padding:22px;
+}
+
+.speaker-info h3{
+    margin: 10px 0 8px;
+    font-size: 25px;
+}
+
+.speaker-info p{
+    color: #666;
+    font-size: 15px;
+}
