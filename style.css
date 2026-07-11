@@ -9,7 +9,7 @@ body{
 
 .container{
     width: 90%;
-    max-width: 1200px;
+    max-width: 950px;
     margin: auto;
 }
 
@@ -63,6 +63,7 @@ cursor: pointer;
 }
 
 /* banner area  */
+
 .hero-banner{
     background-image:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)), url("./imges/banner.jpg");
     background-size: cover;
@@ -161,7 +162,7 @@ text-transform: uppercase;
 /*  pricing area  */
 
 .pricing-cards{
-    padding: 80px 0;
+    padding: 40px 0;
 }
 
 .pricing-categories{
@@ -261,77 +262,72 @@ border: none;
 
 /* ai use  */
 
-
-.faq{
-    padding:56px 0;
-    background:#80a6cc;
-    border-radius: 20px;
-}
-.faq{
-    padding:100px 0;
-    background:
-        
-        url("./imges/build.jpj.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+.why-attend{
+    text-align: center;
+    padding: 100px 0;
 }
 
-.section-title{
-    text-align:center;
-    margin-bottom:60px;
+.why-attend h2{
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 15px;
 }
 
-.section-title h2{
-    font-size:40px;
-    color:#e7edf7;
-    margin-bottom:15px;
+.section-description{
+    max-width: 700px;
+    margin: 0 auto 60px;
+    color: #6b7280;
+    line-height: 1.7;
 }
 
-.section-title p{
-    color:#e7edf7;
-    font-size:18px;
+.features{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
 }
 
-.faq-container{
-    max-width:900px;
-    margin:auto;
+.feature-card{
+    background: #fff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: .3s;
 }
 
-.faq-item{
-    background:#b8daee;
-    border:1px solid #6fa2f0;
-    border-radius:25px;
-    padding:25px;
-    margin-bottom:20px;
-    transition:.3s;
+.feature-card:hover{
+    transform: translateY(-8px);
 }
 
-.faq-item:hover{
-    border-color:#2563eb;
-    transform:translateY(-3px);
+.feature-card h3{
+    margin-bottom: 15px;
+    color: #2563eb;
+    font-size: 24px;
 }
 
-.faq-item h3{
-    color:#0c0c0c;
-    margin-bottom:10px;
-    font-size:22px;
+.feature-card p{
+    color: #555;
+    line-height: 1.7;
 }
 
-.faq-item p{
-    color:#0f0e0e;
-    line-height:1.7;
+.schedule-btn{
+    display: inline-block;
+    margin-top: 50px;
+    padding: 15px 35px;
+    background: #2563eb;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
 }
 
-hr{
-    margin-top: 70px;
-    margin-bottom: 0;
+.schedule-btn:hover{
+    background: #1d4ed8;
 }
+
  /* footer  */
 .footer-area{
     background: #0b1623 ;
-    padding: 35px 0;
+    padding: 20px 0;
     border-radius: 1px solid #fff;
 }
 
