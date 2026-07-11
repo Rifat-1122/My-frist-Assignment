@@ -160,3 +160,181 @@ text-transform: uppercase;
     color: #666;
     font-size: 15px;
 }
+
+/*  pricing area  */
+
+/* pricing area desing  */
+.pricing-cards{
+    padding: 80px 0;
+}
+
+.pricing-categories{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pricing-categories h2{
+font-size: 50px;
+margin-bottom: 11px;
+}
+.pricing-categories p{
+    color: #666;
+    font-size: 18px;
+}
+
+.pricing-area{
+   display: grid; 
+   grid-template-columns: repeat(3,1fr);
+   gap: 31px;
+}
+
+
+/* card and plan desing  */
+.card{
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+}
+.card .plan{
+    font-size: 14px;
+    font-weight: 600;
+    color:#555 ;
+}
+
+.card h3{
+    font-size: 52px;
+    margin:20px 0 5px;
+}
+
+.price{
+    color: #666;
+    margin-bottom: 20px;
+}
+.card hr{
+    margin: 20px 0;
+}
+.card ul{
+    list-style: none;
+}
+.card ul li {
+    margin: 18px 0;
+    font-size: 17px;
+}
+
+.card ul{
+    padding-left: 20px;
+    list-style-type: disc;
+}
+.card ul li {
+    margin: 18px 0;
+}
+.card button{
+    width: 100%;
+    padding: 15px;
+    border:2px solid #2563eb;
+    background: #fff;
+    color: #2563eb;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+
+/* pricing area desing  end */
+
+
+/* this for pro area  */
+.pro-area{
+    background: #111827;
+    color: #fff;
+}
+
+.pro-area .plan,
+.pro-area .price{
+    color:#d1d5db ;
+}
+
+.pro-area hr{
+    border-color:#374151 ;
+}
+.pro-area button{
+background: #2563eb;
+color:#fff;
+border: none;
+}
+
+/* this for pro area end */
+
+
+
+.faq{
+    padding:56px 0;
+    background:#80a6cc;
+    border-radius: 20px;
+}
+.faq{
+    padding:100px 0;
+    background:
+        
+        url("./imges/build.jpj.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.section-title h2{
+    font-size:40px;
+    color:#e7edf7;
+    margin-bottom:15px;
+}
+
+.section-title p{
+    color:#e7edf7;
+    font-size:18px;
+}
+
+.faq-container{
+    max-width:900px;
+    margin:auto;
+}
+
+.faq-item{
+    background:#b8daee;
+    border:1px solid #6fa2f0;
+    border-radius:25px;
+    padding:25px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.faq-item:hover{
+    border-color:#2563eb;
+    transform:translateY(-3px);
+}
+
+.faq-item h3{
+    color:#0c0c0c;
+    margin-bottom:10px;
+    font-size:22px;
+}
+
+.faq-item p{
+    color:#0f0e0e;
+    line-height:1.7;
+}
+
+
+
+
+
+
+
