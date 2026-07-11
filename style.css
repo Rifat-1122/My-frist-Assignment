@@ -21,7 +21,6 @@ body{
     align-items: center;
     padding: 20px 0;
 }
- /* left area  */
 .logo-area{
     display: flex;
     align-items: center;
@@ -40,7 +39,6 @@ line-height: 1;
     font-weight: 600;
 }
 
-/* midil area  */
 
 .menu-bar{
     display: flex;
@@ -54,7 +52,6 @@ line-height: 1;
     font-weight: 600;
 }
 
-/* right area  */
 .nav-btn button {
 background: #054ca8;
 color: white;
@@ -80,7 +77,7 @@ cursor: pointer;
 .bannar-content{
     text-align: center;
     color: white;
-    max-width: 900px;
+    max-width: 1200px;
     padding: 20px;
 }
 
@@ -95,7 +92,7 @@ margin-bottom: 20px;
 font-size: 20px;
 line-height: 1.6;
 color: white;
-margin-bottom:800px;
+margin-bottom:70px;
 }
 .btn{
     display: inline-block;
@@ -163,7 +160,6 @@ text-transform: uppercase;
 
 /*  pricing area  */
 
-/* pricing area desing  */
 .pricing-cards{
     padding: 80px 0;
 }
@@ -189,7 +185,6 @@ margin-bottom: 11px;
 }
 
 
-/* card and plan desing  */
 .card{
     background: white;
     border: 1px solid #ddd;
@@ -243,10 +238,8 @@ margin-bottom: 11px;
 }
 
 
-/* pricing area desing  end */
 
 
-/* this for pro area  */
 .pro-area{
     background: #111827;
     color: #fff;
@@ -266,8 +259,7 @@ color:#fff;
 border: none;
 }
 
-/* this for pro area end */
-
+/* ai use  */
 
 
 .faq{
@@ -332,9 +324,69 @@ border: none;
     line-height:1.7;
 }
 
+hr{
+    margin-top: 70px;
+    margin-bottom: 0;
+}
+ /* footer  */
+.footer-area{
+    background: #0b1623 ;
+    padding: 35px 0;
+    border-radius: 1px solid #fff;
+}
 
+.footer-conten{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
 
+.left-area{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
 
+.left-area img{
+width: 11%;
+height: 11%;
+object-fit: contain;
+}
 
+.left-area p{
+color:#9ca3af;
+font-size: 22px;
+}
 
+.right-area{
+    display: flex;
+   flex-direction: column;
+   align-items: flex-end;
+   gap: 24px;
+   padding-right: 35px;
+}
+
+.footer-links{
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a{
+    color:#9ca3af ;
+    text-decoration: none;
+}
+
+.social-icons{
+    display: flex;
+    gap: 15px;
+    
+}
+
+.social-icons i{
+   color: #9ca3af ; 
+   font-size: 19px;
+   cursor: pointer;
+}
 
